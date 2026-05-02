@@ -1,0 +1,16 @@
+Data Reconciliation Summary
+---------------------------
+Execution timestamp: 20260502_000140
+Expected file: expected_payments.csv
+Actual file: actual_payments.csv
+
+Totals:
+Total expected: 1055000
+Total actual: 1040000
+Total difference: -15000
+
+Validation results:
+Duplicated records in actual: 2
+Missing records in actual: 2
+Extra records in actual: 1
+Amount differences: 3

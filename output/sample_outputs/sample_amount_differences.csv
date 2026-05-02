@@ -1,0 +1,4 @@
+employee_id,employee_name_expected,period,expected_amount,employee_name_actual,actual_amount,_merge,amount_difference
+1002,Ana Gomez,2026-04,180000.0,Ana Gomez,175000.0,both,-5000.0
+1004,Lucia Torres,2026-04,200000.0,Lucia Torres,210000.0,both,10000.0
+1004,Lucia Torres,2026-04,200000.0,Lucia Torres,210000.0,both,10000.0

@@ -1,0 +1,3 @@
+employee_id,employee_name_expected,period,expected_amount,employee_name_actual,actual_amount,_merge,amount_difference
+1005,Martin Silva,2026-04,160000.0,,,left_only,-160000.0
+1006,Sofia Luna,2026-04,190000.0,,,left_only,-190000.0

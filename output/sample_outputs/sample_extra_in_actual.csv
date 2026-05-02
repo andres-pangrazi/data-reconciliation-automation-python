@@ -1,0 +1,2 @@
+employee_id,employee_name_expected,period,expected_amount,employee_name_actual,actual_amount,_merge,amount_difference
+1007,,2026-04,,Empleado Extra,120000.0,right_only,120000.0
